@@ -454,7 +454,7 @@ $("changePasswordForm").onsubmit = async e => {
     alert("Nu s-a putut schimba parola. Verifică parola actuală.");
   }
 };
-function setAdmin(user){isAdmin=user?.uid==="0QTuxd5hr5QH8414MHqBN4rv4Tm2";$("adminLogin").classList.toggle("hidden",isAdmin);$("adminTools").classList.toggle("hidden",!isAdmin);$("accountBox").innerHTML=isAdmin?'Conectat ca<br><b>Administrator</b><br><span class="small">'+esc(user.email)+'</span>':'Mod vizitator<br><b>Rezervări săli</b><br><span class="small">Program: 07:00–18:00</span>';renderAll();renderAdmin()}
+function setAdmin(user){isAdmin=user?.uid==="O6Wf7TA6UKWscSguPhdM9kzdjY73";$("adminLogin").classList.toggle("hidden",isAdmin);$("adminTools").classList.toggle("hidden",!isAdmin);$("accountBox").innerHTML=isAdmin?'Conectat ca<br><b>Administrator</b><br><span class="small">'+esc(user.email)+'</span>':'Mod vizitator<br><b>Rezervări săli</b><br><span class="small">Program: 07:00–18:00</span>';renderAll();renderAdmin()}
 
 if(configured){
  try{const app=initializeApp(firebaseConfig);db=getFirestore(app);auth=getAuth(app);$("notice").classList.add("hidden");
